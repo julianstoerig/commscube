@@ -1,5 +1,32 @@
 = Sprint 2 Übersicht
 
+zweite besprechung:
+
+- präsentation (mit Folien, usw., ca. 5 - 10 min, "nur interessantes")
+- tech
+  - neues gehäuse
+  - epaper
+  - fertige oberfläche
+  - USB vom Rechner mit Webserial
+  - drei fertige Geräte, zwei im Gehäuse, einer nicht im Gehäuse
+  - selber Ablauf wie Sprint 1
+- Ablauf:
+  - präsentation
+  - demonstration explosionskontruktion/zeichnung
+  - DEMO:
+    - zwei geräte angeschaltet, auf öffentlichem Kanal
+    - per RNG ein Gerät als sender auswählen
+    - davon per RNG eine der 5 fixnachrichten senden
+    - Empfang beim Empfänger über Dok.Kam./Beamer kontrollieren
+    - auf privaten Kanal umschalten; DEMO wiederholen
+
+- ERST ZUR VERNISSAGE:
+  - explosionszeichnung / Schaltbild vom Gerät
+  - "explosionskonstruktion", funktionsfähig
+  - "Kleiner Film"/Bilder die demonstrieren, wie es ohne geht
+
+erste besprechung:
+
 - display funktioniert
     - falls richtiges Display angekommen, dann darauf ausweichen
     - erstmal mit OLED/TFT (in E204 vorhanden) entwickeln
