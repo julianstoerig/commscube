@@ -132,7 +132,7 @@
   = Motivation
   #kern[Helfer müssen sich auch dann verständigen, wenn Handynetz und Behördenfunk ausfallen.]
 
-  Wir haben deshalb ein robustes Gerät für kurze Textnachrichten entworfen. Es braucht weder Funkmasten noch Internet oder Steckdose.
+  Wir haben deshalb ein robustes Gerät für kurze Textnachrichten gebaut. Es braucht weder Funkmasten noch Internet oder Steckdose.
 
   #figure(
     image("bilder/commscube_foto.png", width: 14cm),
@@ -205,7 +205,7 @@
   Ein Handy hält etwa einen Tag. Der CommsCube hält im Dauerbetrieb rund siebenmal so lange, mit der Ladung von etwa zwei Handyakkus @handyakku.
 
   == Fazit
-  Nach Entwurf und Rechnung eignet sich ein Mesh aus #box[CommsCubes] als einfaches Ersatzsystem für Textnachrichten.
+  Nach Aufbau und Rechnung eignet sich ein Mesh aus #box[CommsCubes] als einfaches Ersatzsystem für Textnachrichten. Es kommt ohne Infrastruktur aus und der Akku reicht für mehrere Tage.
 ]
 
 #let vertiefung-3 = vertiefung[Akkulaufzeit][
