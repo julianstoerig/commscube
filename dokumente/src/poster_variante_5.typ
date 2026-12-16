@@ -43,13 +43,28 @@
   [#strong[#it.supplement #context it.counter.display(it.numbering):] #it.body]
 }
 
-// Hervorgehobener Kernsatz mit Akzentlinie links
+// Kernaussage eines Teils, steht direkt unter der Überschrift.
+// Die drei Kernaussagen ergeben zusammen die Kurzfassung des Posters.
 #let kern(inhalt) = block(
   width: 100%,
+  below: 1.4cm,
   stroke: (left: 0.35cm + akzent),
   inset: (left: 1.2cm, y: 0.4cm),
-  text(style: "italic", inhalt),
+  {
+    set text(size: 48pt, weight: "bold", hyphenate: false)
+    set par(justify: false, leading: 0.5em)
+    inhalt
+  },
 )
+
+// Vertiefung am Fuß eines Teils, grau hinterlegt und kleiner gesetzt.
+// Der Rest des Posters ist ohne sie verständlich.
+#let vertiefung(titel, inhalt) = {
+  set text(size: 32pt)
+  set par(justify: false)
+  heading(level: 2)[#text(fill: grau, weight: "regular")[Für Interessierte:] #titel]
+  inhalt
+}
 
 // Kopf
 #let kopf = stack(
@@ -97,15 +112,16 @@
     }
     let (ax, ay) = knoten.first()
     let (bx, by) = knoten.last()
-    place(dx: ax * e - 2cm, dy: ay * e + 0.3cm, text(size: 26pt, weight: "bold")[A])
-    place(dx: bx * e + 1.1cm, dy: by * e - 0.2cm, text(size: 26pt, weight: "bold")[B])
+    place(dx: ax * e - 1.2cm, dy: ay * e + 1.2cm, text(size: 44pt, weight: "bold")[A])
+    place(dx: bx * e + 1.1cm, dy: by * e - 0.5cm, text(size: 44pt, weight: "bold")[B])
   })
 }
 
-// Literatur, Einträge auf vier Spalten verteilt (dafür feste Höhe)
+// Literatur, Einträge auf drei Spalten verteilt (dafür feste Höhe)
 #let literatur = block(width: 100%, stroke: (top: 0.08cm + linie), inset: (top: 1cm))[
   #set text(size: 26pt, fill: grau)
-  #block(height: 6cm, columns(4, gutter: 2.5cm, bibliography("refs.bib", title: none, style: "ieee")))
+  #set par(justify: false)
+  #block(height: 6.6cm, columns(3, gutter: 2.5cm, bibliography("refs.bib", title: none, style: "ieee")))
 ]
 
 
@@ -123,80 +139,80 @@
   )
 }
 
-// Aufbau jedes Teils: kurze Einleitung als Fließtext, eine Kernaussage,
-// danach Einzelheiten unter Zwischentiteln als Aufzählung ganzer Sätze oder Satzteile.
+// Aufbau jedes Teils: Kernaussage, Einzelheiten unter Zwischentiteln, Vertiefung.
 
 #let teil-1 = [
   = Motivation
-  Im Ernstfall fallen gewohnte Kommunikationswege aus. Der BOS-Digitalfunk (TETRA) kann bei Großschadenslagen ausfallen oder überlastet werden, Mobilfunk und Internet hängen am Stromnetz. Einsatz- und Hilfskräften fehlt dann ein einfacher und schneller Weg, wichtige Nachrichten auszutauschen.
+  #kern[Helfer müssen sich auch dann verständigen, wenn Handynetz und Behördenfunk ausfallen.]
 
-  #kern[Ziel: ein robustes Gerät für Textnachrichten, das ohne externe Infrastruktur funktioniert. Es ersetzt keinen TETRA-Funk im Regelbetrieb, sondern springt ein, wenn gewohnte Wege ausfallen.]
+  Wir haben deshalb ein robustes Gerät für kurze Textnachrichten entworfen. Es braucht weder Funkmasten noch Internet oder Steckdose.
+
+  == Einsatzbeispiele
+  - Blackout: Hilfsstationen bleiben in Kontakt.
+  - Großeinsatz: Helfer stimmen Material und Verpflegung ab, ohne den Einsatzfunk zu belegen.
 
   == Anforderungen
-  - Funktioniert ohne Mobilfunk, Internet und Stromnetz.
   - Reicht mehrere Kilometer weit.
-  - Sendet Freitext, gespeicherte Nachrichten und Notfall-Meldungen auf Knopfdruck.
+  - Sendet freie und gespeicherte Texte sowie Notfall-Meldungen auf Knopfdruck.
   - Ist ohne Funkausbildung und mit Handschuhen bedienbar.
   - Bleibt bei Sonne und Dunkelheit lesbar.
   - Läuft mehrere Tage mit einer Akkuladung.
 ]
 
+#let vertiefung-1 = vertiefung[Behördenfunk][
+  Polizei, Feuerwehr und Rettungsdienst nutzen den BOS-Digitalfunk (TETRA). Er kann bei Großschadenslagen ausfallen oder überlastet sein. Der CommsCube ersetzt ihn nicht im Regelbetrieb, sondern springt ein, wenn gewohnte Wege ausfallen.
+]
+
 #let teil-2 = [
   = Lösungsansatz
-  Akkubetriebene Handfunkgeräte bilden untereinander ein Netz. Dieses sogenannte "Mesh" wächst mit jedem weiteren Gerät.
+  #kern[Jedes Gerät leitet Nachrichten für andere weiter. So entsteht ein Funknetz ohne Masten und Zentrale.]
 
-  #kern[Jedes Gerät ist ein Knoten und leitet Nachrichten für andere weiter. Eine Zentrale gibt es nicht.]
-
-  == Mesh-Routing
+  == Mesh-Netz
   #nebeneinander(
-    18.7cm,
+    20cm,
     bild-rechts: true,
     [#figure(
-      block(stroke: 0.05cm + linie, inset: 1cm, scale(75%, reflow: true, mesh)),
-      caption: [Nachricht von A nach B über drei Zwischenstationen],
+      block(stroke: 0.05cm + linie, inset: 1cm, scale(80%, reflow: true, mesh)),
+      caption: [Weg einer Nachricht von A nach B über drei andere Geräte],
     ) <abb-mesh>],
     [
-      - Jeder Knoten sendet eine Nachricht einmal weiter @meshtastic-algo.
-      - Eine Nachricht wird bis zu dreimal weitergeleitet @meshtastic-lora.
-      - Fällt ein Knoten aus, nimmt die Nachricht einen anderen Weg.
-      - AES verschlüsselt jede Nachricht @meshtastic-enc.
+      - Das Netz heißt "Mesh" und wächst mit jedem weiteren Gerät.
+      - Fällt ein Gerät aus, nimmt die Nachricht einen anderen Weg.
+      - Alle Nachrichten sind verschlüsselt.
     ],
   )
 
-  == Systemaufbau
+  == Aufbau des Geräts
   #nebeneinander(
-    15cm,
+    13.5cm,
     bild-rechts: true,
     [#figure(
       image("bilder/commscube_mockup.png", width: 100%),
-      caption: [Entwurf des CommsCube],
+      caption: [Entwurf],
     ) <abb-geraet>],
     [
-      - Kernmodul RAK4631 mit LoRa-Funk im lizenzfreien 868-MHz-Band @rak4631 @lora-wiki.
-      - Meshtastic als quelloffenes Protokoll @meshtastic-intro.
-      - E-Paper-Anzeige mit 4,2 Zoll.
-      - Große Tasten, Drehrad und versenkter Notfall-Taster.
-      - Li-Ionen-Akku mit 10~000~mAh.
+      - Funk: LoRa bei 868~MHz, lizenzfrei. Überträgt wenig Daten, dafür weit und sparsam @lora-wiki.
+      - Software: Meshtastic, quelloffen @meshtastic-intro.
+      - Anzeige: E-Paper mit 4,2 Zoll, braucht fast nur beim Umschalten Strom.
+      - Bedienung: große Tasten, Drehrad, versenkter Notfall-Taster.
+      - Ortung: Satellitenempfänger (GNSS).
+      - Akku: Li-Ionen mit 10~000~mAh.
     ],
   )
 ]
 
+#let vertiefung-2 = vertiefung[Regeln beim Weiterleiten][
+  - Managed Flooding: Geräte mit schwachem Empfang senden zuerst, denn sie liegen meist am Rand der Reichweite. Wer eine Nachricht schon von anderen weitergeleitet hört, sendet sie nicht noch einmal @meshtastic-algo.
+  - Hop-Limit: Eine Nachricht wird bis zu dreimal weitergeleitet @meshtastic-lora.
+  - Verschlüsselung: AES mit einem Schlüssel je Kanal @meshtastic-enc.
+  - Kernmodul: RAK4631 mit Controller nRF52840 und Funkchip SX1262 @rak4631.
+]
+
 #let teil-3 = [
   = Ergebnis
-  #kern[Ein LoRa-Mesh auf Basis von Meshtastic eignet sich als einfaches Ersatzsystem für Textnachrichten.]
-
-  == Versuch
-  - Zwei eigene Knoten und ein handelsübliches Meshtastic-Gerät tauschen Nachrichten über das Mesh aus.
-
-  #figure(
-    image("bilder/map_plus_logo.png", width: 26cm),
-    caption: [Meshtastic-Knoten im Raum München (Platzhalter)],
-  ) <abb-karte>
+  #kern[Eine Akkuladung reicht für rund 7~Tage Dauerbetrieb, in Bereitschaft für rund 20~Tage.]
 
   == Energiebedarf
-  - Der Akku hält auch im Dauerbetrieb mindestens 8 Tage (@abb-energie).
-  - Am meisten verbraucht das dauerhaft laufende GNSS-Modul.
-
   #[
     #show figure: set align(left)
     #figure(
@@ -205,17 +221,29 @@
     ) <abb-energie>
   ]
 
-  == Ausblick
-  - Tests unter Einsatzbedingungen und Messung des Energiebedarfs.
+  Im Dauerbetrieb läuft die Satellitenortung ständig. Sie braucht dann gut die Hälfte des Stroms. In Bereitschaft ist sie aus, im Einsatz misst sie alle 15 Minuten.
+
+  == Fazit
+  Nach Entwurf und Rechnung eignet sich ein Mesh aus #box[CommsCubes] als einfaches Ersatzsystem für Textnachrichten.
 ]
 
-// Drei Teile von links nach rechts, getrennt durch senkrechte Linien
-// Motivation braucht am wenigsten Platz
+#let vertiefung-3 = vertiefung[Rechnung für den Dauerbetrieb][
+  Laufzeit $T$ aus nutzbarem Anteil $eta$, Ladung $C$ und mittlerem Strom $I$. Von den 49~mA braucht die Ortung 27~mA und der Funk 19~mA @l76k @rak4631. Die 85~% sind eine Annahme für Kälte und Alterung.
+
+  $ T = (eta dot C) / I = (0","85 dot 10 thin 000 "mAh") / (49 "mA") approx 173 "h" approx 7 "Tage" $
+]
+
+// Drei Teile von links nach rechts, getrennt durch senkrechte Linien.
+// Darunter je eine Vertiefung, alle drei gleich hoch.
+#let trennlinie = align(center, line(angle: 90deg, length: 100%, stroke: 0.06cm + linie))
 #let teile = grid(
-  columns: (0.7fr, 1.2fr, 1.1fr),
-  inset: (x, y) => (left: if x > 0 { 2.5cm } else { 0cm }, right: if x < 2 { 2.5cm } else { 0cm }),
-  stroke: (x, y) => if x > 0 { (left: 0.06cm + linie) },
-  teil-1, teil-2, teil-3,
+  columns: (0.8fr, 4cm, 1.25fr, 4cm, 1fr),
+  rows: (1fr, auto),
+  row-gutter: 1cm,
+  inset: (x, y) => if y == 1 and calc.even(x) { 1.2cm } else { 0cm },
+  fill: (x, y) => if y == 1 and calc.even(x) { luma(242) },
+  teil-1, trennlinie, teil-2, trennlinie, teil-3,
+  vertiefung-1, [], vertiefung-2, [], vertiefung-3,
 )
 
 // Ganze Seite als Raster mit fester Höhe
