@@ -121,8 +121,8 @@
 
 // Literatur, Einträge auf drei Spalten verteilt (dafür feste Höhe)
 #let literatur = block(width: 100%, stroke: (top: 0.08cm + linie), inset: (top: 1cm))[
-  #set text(size: 26pt, fill: grau)
-  #block(height: 11.3cm, columns(3, gutter: 3cm, bibliography("refs.bib", title: none, style: "ieee")))
+  #set text(size: 21pt, fill: grau)
+  #block(height: 10.2cm, columns(3, gutter: 3cm, bibliography("refs.bib", title: none, style: "ieee")))
 ]
 
 
