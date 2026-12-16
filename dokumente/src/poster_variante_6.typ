@@ -119,6 +119,41 @@
   })
 }
 
+// Explosionszeichnung mit nummerierten Teilen, Beschriftung in gleichen Abständen.
+// Je Teil: Punkt in der Zeichnung in Pixeln der Vorlage (596 × 1088) und Name
+#let explosion(breite: 10cm) = {
+  let teile = (
+    (547, 199, [Gehäuse vorn]),
+    (392, 377, [E-Paper, 4,2 Zoll]),
+    (250, 573, [Basisplatine]),
+    (425, 580, [Tastenfeld]),
+    (261, 667, [Funkmodul RAK4631]),
+    (293, 682, [Summer]),
+    (191, 705, [Satellitenortung (GPS)]),
+    (444, 848, [Drehrad]),
+    (520, 849, [Gehäuse hinten]),
+    (185, 862, [Notfall-Taster]),
+    (564, 1007, [Akku, 10~000~mAh]),
+  )
+  let px = breite / 596
+  let hoehe = 1088 * px
+  let spalte = breite + 0.9cm
+  set text(size: 32pt, hyphenate: false)
+  block(width: 100%, height: hoehe, {
+    place(image("bilder/explosionszeichnung.png", width: breite))
+    for (i, (x, y, name)) in teile.enumerate() {
+      let mitte = (i + 0.5) * hoehe / teile.len()
+      let nummer = text(size: 28pt, weight: "bold")[#(i + 1)]
+      place(line(start: (x * px, y * px), end: (spalte, mitte), stroke: 0.07cm + dunkel))
+      place(dx: x * px - 0.15cm, dy: y * px - 0.15cm, circle(radius: 0.15cm, fill: dunkel))
+      place(left + horizon, dx: spalte, dy: mitte - hoehe / 2, grid(
+        columns: 2, column-gutter: 0.4cm, align: horizon,
+        circle(radius: 0.7cm, fill: akzent, inset: 0cm, align(center + horizon, nummer)), name,
+      ))
+    }
+  })
+}
+
 // Literatur, Einträge auf drei Spalten verteilt (dafür feste Höhe)
 #let literatur = block(width: 100%, stroke: (top: 0.08cm + linie), inset: (top: 1cm))[
   #set text(size: 21pt, fill: grau)
@@ -163,8 +198,8 @@
 
   == Mesh-Netz
   #figure(
-    block(stroke: 0.05cm + linie, width: 100%, inset: 0.8cm, align(center, scale(88%, reflow: true, mesh))),
-    caption: [Weg einer Nachricht von A nach B über drei andere Geräte],
+    block(stroke: 0.05cm + linie, width: 100%, inset: 0.8cm, align(center, scale(71%, reflow: true, mesh))),
+    caption: [Weg einer Nachricht von A nach B],
   ) <abb-mesh>
 
   - Das "Mesh" (englisch für Netz) wächst mit jedem weiteren Gerät.
@@ -172,11 +207,12 @@
   - Alle Nachrichten sind mit AES verschlüsselt @meshtastic-enc.
 
   == Aufbau des Geräts
+  #figure(
+    explosion(),
+    caption: [Explosionszeichnung der einzelnen Module. 3D-Modelle der Platinen: RAKwireless @rak-3d, WeAct @weact-3d],
+  ) <abb-explosion>
+
   - Funk: LoRa bei 868~MHz, lizenzfrei. Überträgt wenig Daten, dafür weit und energiesparend @lora-wiki.
-  - Anzeige: E-Paper mit 4,2 Zoll, braucht fast nur beim Umschalten Strom.
-  - Bedienung: große Tasten, Drehrad, versenkter Notfall-Taster.
-  - Ortung: über die Satelliten von GPS (USA), GLONASS (Russland) und BeiDou (China) @l76k.
-  - Akku: Li-Ionen mit 10~000~mAh.
 ]
 
 #let vertiefung-2 = vertiefung[Software][
