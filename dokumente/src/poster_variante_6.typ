@@ -135,8 +135,8 @@
   Wir haben deshalb ein robustes Gerät für kurze Textnachrichten entworfen. Es braucht weder Funkmasten noch Internet oder Steckdose.
 
   #figure(
-    image("bilder/commscube_mockup.png", width: 14.5cm),
-    caption: [Entwurf des CommsCube],
+    image("bilder/commscube_foto.png", width: 14cm),
+    caption: [Foto des CommsCube],
   ) <abb-geraet>
 
   == Einsatzbeispiele
