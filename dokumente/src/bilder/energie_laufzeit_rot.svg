@@ -48,24 +48,24 @@ z
    </g>
    <g id="patch_4">
     <path d="M 222.911563 74.980539 
-L 471.923472 74.980539 
-L 471.923472 109.44522 
+L 506.186087 74.980539 
+L 506.186087 109.44522 
 L 222.911563 109.44522 
 z
 " clip-path="url(#p281a2f6029)" style="fill: #fc5555"/>
    </g>
    <g id="patch_5">
     <path d="M 222.911563 132.421674 
-L 457.375282 132.421674 
-L 457.375282 166.886355 
+L 502.741376 132.421674 
+L 502.741376 166.886355 
 L 222.911563 166.886355 
 z
 " clip-path="url(#p281a2f6029)" style="fill: #fc5555"/>
    </g>
    <g id="patch_6">
     <path d="M 222.911563 189.862809 
-L 274.089241 189.862809 
-L 274.089241 224.327489 
+L 333.32673 189.862809 
+L 333.32673 224.327489 
 L 222.911563 224.327489 
 z
 " clip-path="url(#p281a2f6029)" style="fill: #fc5555"/>
@@ -89,21 +89,21 @@ L 0 3.5
     <g id="xtick_2">
      <g id="line2d_2">
       <g>
-       <use xlink:href="#m519ef448d7" x="347.214355" y="234.666894" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m519ef448d7" x="376.761327" y="234.666894" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_2">
-      <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: middle" x="347.214355" y="267.620894" transform="rotate(-0 347.214355 267.620894)">20</text>
+      <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: middle" x="376.761327" y="267.620894" transform="rotate(-0 376.761327 267.620894)">10</text>
      </g>
     </g>
     <g id="xtick_3">
      <g id="line2d_3">
       <g>
-       <use xlink:href="#m519ef448d7" x="471.517148" y="234.666894" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m519ef448d7" x="530.611091" y="234.666894" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_3">
-      <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: middle" x="471.517148" y="267.620894" transform="rotate(-0 471.517148 267.620894)">40</text>
+      <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: middle" x="530.611091" y="267.620894" transform="rotate(-0 530.611091 267.620894)">20</text>
      </g>
     </g>
     <g id="text_4">
@@ -168,16 +168,16 @@ L 578.177566 234.666894
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_9">
-    <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: start" x="537.838522" y="41.820151" transform="rotate(-0 537.838522 41.820151)">50</text>
+    <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: start" x="537.838522" y="41.725745" transform="rotate(-0 537.838522 41.725745)">20</text>
    </g>
    <g id="text_10">
-    <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: start" x="477.923472" y="99.166879" transform="rotate(-0 477.923472 99.166879)">40</text>
+    <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: start" x="512.186087" y="99.166879" transform="rotate(-0 512.186087 99.166879)">18</text>
    </g>
    <g id="text_11">
-    <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: start" x="463.375282" y="156.608014" transform="rotate(-0 463.375282 156.608014)">38</text>
+    <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: start" x="508.741376" y="156.608014" transform="rotate(-0 508.741376 156.608014)">18</text>
    </g>
    <g id="text_12">
-    <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: start" x="280.089241" y="214.049149" transform="rotate(-0 280.089241 214.049149)">8</text>
+    <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: start" x="339.32673" y="214.049149" transform="rotate(-0 339.32673 214.049149)">7</text>
    </g>
   </g>
  </g>

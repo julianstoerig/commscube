@@ -48,24 +48,24 @@ z
    </g>
    <g id="patch_4">
     <path d="M 229.066094 73.778638 
-L 471.872261 73.778638 
-L 471.872261 107.632182 
+L 505.281001 73.778638 
+L 505.281001 107.632182 
 L 229.066094 107.632182 
 z
 " clip-path="url(#p11011f5e3a)" style="fill: #141414"/>
    </g>
    <g id="patch_5">
     <path d="M 229.066094 130.201212 
-L 457.686634 130.201212 
-L 457.686634 164.054756 
+L 501.922138 130.201212 
+L 501.922138 164.054756 
 L 229.066094 164.054756 
 z
 " clip-path="url(#p11011f5e3a)" style="fill: #141414"/>
    </g>
    <g id="patch_6">
     <path d="M 229.066094 186.623786 
-L 278.96835 186.623786 
-L 278.96835 220.47733 
+L 336.729553 186.623786 
+L 336.729553 220.47733 
 L 229.066094 220.47733 
 z
 " clip-path="url(#p11011f5e3a)" style="fill: #141414"/>
@@ -89,11 +89,11 @@ L 0 3.5
     <g id="xtick_2">
      <g id="line2d_2">
       <g>
-       <use xlink:href="#m519ef448d7" x="532.078556" y="230.633394" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m519ef448d7" x="529.097298" y="230.633394" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_2">
-      <text style="font-size: 39px; font-family: 'TeX Gyre Termes', 'Nimbus Roman'; text-anchor: middle" x="532.078556" y="268.170394" transform="rotate(-0 532.078556 268.170394)">50</text>
+      <text style="font-size: 39px; font-family: 'TeX Gyre Termes', 'Nimbus Roman'; text-anchor: middle" x="529.097298" y="268.170394" transform="rotate(-0 529.097298 268.170394)">20</text>
      </g>
     </g>
     <g id="text_3">
@@ -158,16 +158,16 @@ L 575.478348 230.633394
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_8">
-    <text style="font-size: 39px; font-family: 'TeX Gyre Termes', 'Nimbus Roman'; text-anchor: start" x="536.294141" y="45.319836" transform="rotate(-0 536.294141 45.319836)">50</text>
+    <text style="font-size: 39px; font-family: 'TeX Gyre Termes', 'Nimbus Roman'; text-anchor: start" x="536.294141" y="45.319836" transform="rotate(-0 536.294141 45.319836)">20</text>
    </g>
    <g id="text_9">
-    <text style="font-size: 39px; font-family: 'TeX Gyre Termes', 'Nimbus Roman'; text-anchor: start" x="477.872261" y="101.74241" transform="rotate(-0 477.872261 101.74241)">40</text>
+    <text style="font-size: 39px; font-family: 'TeX Gyre Termes', 'Nimbus Roman'; text-anchor: start" x="511.281001" y="101.74241" transform="rotate(-0 511.281001 101.74241)">18</text>
    </g>
    <g id="text_10">
-    <text style="font-size: 39px; font-family: 'TeX Gyre Termes', 'Nimbus Roman'; text-anchor: start" x="463.686634" y="158.164984" transform="rotate(-0 463.686634 158.164984)">38</text>
+    <text style="font-size: 39px; font-family: 'TeX Gyre Termes', 'Nimbus Roman'; text-anchor: start" x="507.922138" y="158.164984" transform="rotate(-0 507.922138 158.164984)">18</text>
    </g>
    <g id="text_11">
-    <text style="font-size: 39px; font-family: 'TeX Gyre Termes', 'Nimbus Roman'; text-anchor: start" x="284.96835" y="214.587558" transform="rotate(-0 284.96835 214.587558)">8</text>
+    <text style="font-size: 39px; font-family: 'TeX Gyre Termes', 'Nimbus Roman'; text-anchor: start" x="342.729553" y="214.587558" transform="rotate(-0 342.729553 214.587558)">7</text>
    </g>
   </g>
  </g>

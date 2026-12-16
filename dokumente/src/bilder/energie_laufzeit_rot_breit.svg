@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="670.416937pt" height="371.386579pt" viewBox="0 0 670.416937 371.386579" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="670.416937pt" height="371.161829pt" viewBox="0 0 670.416937 371.161829" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -20,55 +20,55 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 371.386579 
-L 670.416937 371.386579 
+   <path d="M 0 371.161829 
+L 670.416937 371.161829 
 L 670.416937 0 
 L 0 0 
-L 0 371.386579 
+L 0 371.161829 
 z
 " style="fill: none"/>
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 222.911563 277.186579 
-L 663.216937 277.186579 
+    <path d="M 222.911563 276.961829 
+L 663.216937 276.961829 
 L 663.216937 7.2 
 L 222.911563 7.2 
-L 222.911563 277.186579 
+L 222.911563 276.961829 
 z
 " style="fill: none"/>
    </g>
    <g id="patch_3">
-    <path d="M 222.911563 19.472117 
-L 605.785801 19.472117 
-L 605.785801 60.379175 
-L 222.911563 60.379175 
+    <path d="M 222.911563 19.461901 
+L 605.785801 19.461901 
+L 605.785801 60.334906 
+L 222.911563 60.334906 
 z
-" clip-path="url(#p9762a492e1)" style="fill: #fc5555"/>
+" clip-path="url(#p635bb355b1)" style="fill: #fc5555"/>
    </g>
    <g id="patch_4">
-    <path d="M 222.911563 87.650546 
-L 531.528994 87.650546 
-L 531.528994 128.557604 
-L 222.911563 128.557604 
+    <path d="M 222.911563 87.583575 
+L 573.992989 87.583575 
+L 573.992989 128.45658 
+L 222.911563 128.45658 
 z
-" clip-path="url(#p9762a492e1)" style="fill: #fc5555"/>
+" clip-path="url(#p635bb355b1)" style="fill: #fc5555"/>
    </g>
    <g id="patch_5">
-    <path d="M 222.911563 155.828975 
-L 513.498432 155.828975 
-L 513.498432 196.736033 
-L 222.911563 196.736033 
+    <path d="M 222.911563 155.705249 
+L 569.723724 155.705249 
+L 569.723724 196.578254 
+L 222.911563 196.578254 
 z
-" clip-path="url(#p9762a492e1)" style="fill: #fc5555"/>
+" clip-path="url(#p635bb355b1)" style="fill: #fc5555"/>
    </g>
    <g id="patch_6">
-    <path d="M 222.911563 224.007404 
-L 286.339548 224.007404 
-L 286.339548 264.914462 
-L 222.911563 264.914462 
+    <path d="M 222.911563 223.826923 
+L 359.756606 223.826923 
+L 359.756606 264.699927 
+L 222.911563 264.699927 
 z
-" clip-path="url(#p9762a492e1)" style="fill: #fc5555"/>
+" clip-path="url(#p635bb355b1)" style="fill: #fc5555"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
@@ -79,35 +79,35 @@ L 0 3.5
 " style="stroke: #000000; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#m519ef448d7" x="222.911563" y="277.186579" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m519ef448d7" x="222.911563" y="276.961829" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_1">
-      <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: middle" x="222.911563" y="310.140579" transform="rotate(-0 222.911563 310.140579)">0</text>
+      <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: middle" x="222.911563" y="309.915829" transform="rotate(-0 222.911563 309.915829)">0</text>
      </g>
     </g>
     <g id="xtick_2">
      <g id="line2d_2">
       <g>
-       <use xlink:href="#m519ef448d7" x="376.968486" y="277.186579" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m519ef448d7" x="413.588062" y="276.961829" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_2">
-      <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: middle" x="376.968486" y="310.140579" transform="rotate(-0 376.968486 310.140579)">20</text>
+      <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: middle" x="413.588062" y="309.915829" transform="rotate(-0 413.588062 309.915829)">10</text>
      </g>
     </g>
     <g id="xtick_3">
      <g id="line2d_3">
       <g>
-       <use xlink:href="#m519ef448d7" x="531.02541" y="277.186579" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m519ef448d7" x="604.264561" y="276.961829" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_3">
-      <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: middle" x="531.02541" y="310.140579" transform="rotate(-0 531.02541 310.140579)">40</text>
+      <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: middle" x="604.264561" y="309.915829" transform="rotate(-0 604.264561 309.915829)">20</text>
      </g>
     </g>
     <g id="text_4">
-     <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: middle" x="443.06425" y="352.140579" transform="rotate(-0 443.06425 352.140579)">Laufzeit in Tagen</text>
+     <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: middle" x="443.06425" y="351.915829" transform="rotate(-0 443.06425 351.915829)">Laufzeit in Tagen</text>
     </g>
    </g>
    <g id="matplotlib.axis_2">
@@ -119,71 +119,71 @@ L -3.5 0
 " style="stroke: #000000; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#m0c262c5b91" x="222.911563" y="39.925646" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m0c262c5b91" x="222.911563" y="39.898403" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_5">
-      <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: end" x="205.411563" y="52.902646" transform="rotate(-0 205.411563 52.902646)">Bereitschaft</text>
+      <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: end" x="205.411563" y="52.875403" transform="rotate(-0 205.411563 52.875403)">Bereitschaft</text>
      </g>
     </g>
     <g id="ytick_2">
      <g id="line2d_5">
       <g>
-       <use xlink:href="#m0c262c5b91" x="222.911563" y="108.104075" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m0c262c5b91" x="222.911563" y="108.020077" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_6">
-      <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: end" x="205.411563" y="121.081075" transform="rotate(-0 205.411563 121.081075)">Einsatz</text>
+      <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: end" x="205.411563" y="120.997077" transform="rotate(-0 205.411563 120.997077)">Einsatz</text>
      </g>
     </g>
     <g id="ytick_3">
      <g id="line2d_6">
       <g>
-       <use xlink:href="#m0c262c5b91" x="222.911563" y="176.282504" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m0c262c5b91" x="222.911563" y="176.141751" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_7">
-      <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: end" x="205.411563" y="189.259504" transform="rotate(-0 205.411563 189.259504)">Nur Relais*</text>
+      <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: end" x="205.411563" y="189.118751" transform="rotate(-0 205.411563 189.118751)">Nur Relais*</text>
      </g>
     </g>
     <g id="ytick_4">
      <g id="line2d_7">
       <g>
-       <use xlink:href="#m0c262c5b91" x="222.911563" y="244.460933" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m0c262c5b91" x="222.911563" y="244.263425" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_8">
-      <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: end" x="205.411563" y="257.437933" transform="rotate(-0 205.411563 257.437933)">Dauerbetrieb</text>
+      <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: end" x="205.411563" y="257.240425" transform="rotate(-0 205.411563 257.240425)">Dauerbetrieb</text>
      </g>
     </g>
    </g>
    <g id="patch_7">
-    <path d="M 222.911563 277.186579 
+    <path d="M 222.911563 276.961829 
 L 222.911563 7.2 
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_8">
-    <path d="M 222.911563 277.186579 
-L 663.216937 277.186579 
+    <path d="M 222.911563 276.961829 
+L 663.216937 276.961829 
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_9">
-    <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: start" x="611.785801" y="46.974052" transform="rotate(-0 611.785801 46.974052)">50</text>
+    <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: start" x="611.785801" y="46.852403" transform="rotate(-0 611.785801 46.852403)">20</text>
    </g>
    <g id="text_10">
-    <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: start" x="537.528994" y="115.058075" transform="rotate(-0 537.528994 115.058075)">40</text>
+    <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: start" x="579.992989" y="114.974077" transform="rotate(-0 579.992989 114.974077)">18</text>
    </g>
    <g id="text_11">
-    <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: start" x="519.498432" y="183.236504" transform="rotate(-0 519.498432 183.236504)">38</text>
+    <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: start" x="575.723724" y="183.095751" transform="rotate(-0 575.723724 183.095751)">18</text>
    </g>
    <g id="text_12">
-    <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: start" x="292.339548" y="251.414933" transform="rotate(-0 292.339548 251.414933)">8</text>
+    <text style="font-size: 38px; font-family: 'Libertinus Serif', 'Nimbus Roman'; text-anchor: start" x="365.756606" y="251.217425" transform="rotate(-0 365.756606 251.217425)">7</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="p9762a492e1">
-   <rect x="222.911563" y="7.2" width="440.305374" height="269.986579"/>
+  <clipPath id="p635bb355b1">
+   <rect x="222.911563" y="7.2" width="440.305374" height="269.761829"/>
   </clipPath>
  </defs>
 </svg>

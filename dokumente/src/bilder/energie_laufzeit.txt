@@ -1,2 +1,2 @@
-Geschätzte Laufzeit mit 10 000-mAh-Akku je Szenario. Controller nRF52840 mit Satellitenortung und USB-Board. Stromwerte aus Datenblättern.
+Geschätzte Laufzeit mit 10 000-mAh-Akku je Szenario. Controller nRF52840 mit Satellitenortung und USB-Board. Stromwerte überwiegend aus Datenblättern.
 * Leitet nur Nachrichten anderer weiter, ohne Anzeige und Ortung.

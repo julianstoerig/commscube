@@ -48,24 +48,24 @@ z
    </g>
    <g id="patch_4">
     <path d="M 241.754687 82.856947 
-L 680.493956 82.856947 
-L 680.493956 121.326581 
+L 740.861971 82.856947 
+L 740.861971 121.326581 
 L 241.754687 121.326581 
 z
 " clip-path="url(#p72651f27dc)" style="fill: #169d44"/>
    </g>
    <g id="patch_5">
     <path d="M 241.754687 146.973004 
-L 654.861198 146.973004 
-L 654.861198 185.442638 
+L 734.792663 146.973004 
+L 734.792663 185.442638 
 L 241.754687 185.442638 
 z
 " clip-path="url(#p72651f27dc)" style="fill: #169d44"/>
    </g>
    <g id="patch_6">
     <path d="M 241.754687 211.08906 
-L 331.925706 211.08906 
-L 331.925706 249.558695 
+L 436.297471 211.08906 
+L 436.297471 249.558695 
 L 241.754687 249.558695 
 z
 " clip-path="url(#p72651f27dc)" style="fill: #169d44"/>
@@ -89,30 +89,50 @@ L 0 3.5
     <g id="xtick_2">
      <g id="line2d_2">
       <g>
-       <use xlink:href="#m519ef448d7" x="460.766367" y="261.099585" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m519ef448d7" x="377.290239" y="261.099585" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_2">
-      <text style="font-size: 35px; font-family: 'Inter'; text-anchor: middle" x="460.766367" y="302.005835" transform="rotate(-0 460.766367 302.005835)">20</text>
+      <text style="font-size: 35px; font-family: 'Inter'; text-anchor: middle" x="377.290239" y="302.005835" transform="rotate(-0 377.290239 302.005835)">5</text>
      </g>
     </g>
     <g id="xtick_3">
      <g id="line2d_3">
       <g>
-       <use xlink:href="#m519ef448d7" x="679.778046" y="261.099585" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m519ef448d7" x="512.825791" y="261.099585" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_3">
-      <text style="font-size: 35px; font-family: 'Inter'; text-anchor: middle" x="679.778046" y="302.005835" transform="rotate(-0 679.778046 302.005835)">40</text>
+      <text style="font-size: 35px; font-family: 'Inter'; text-anchor: middle" x="512.825791" y="302.005835" transform="rotate(-0 512.825791 302.005835)">10</text>
      </g>
     </g>
-    <g id="text_4">
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m519ef448d7" x="648.361343" y="261.099585" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 35px; font-family: 'Inter'; text-anchor: middle" x="648.361343" y="302.005835" transform="rotate(-0 648.361343 302.005835)">15</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m519ef448d7" x="783.896894" y="261.099585" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 35px; font-family: 'Inter'; text-anchor: middle" x="783.896894" y="302.005835" transform="rotate(-0 783.896894 302.005835)">20</text>
+     </g>
+    </g>
+    <g id="text_6">
      <text style="font-size: 35px; font-family: 'Inter'; text-anchor: middle" x="554.729973" y="348.354468" transform="rotate(-0 554.729973 348.354468)">Laufzeit in Tagen</text>
     </g>
    </g>
    <g id="matplotlib.axis_2">
     <g id="ytick_1">
-     <g id="line2d_4">
+     <g id="line2d_6">
       <defs>
        <path id="m0c262c5b91" d="M 0 0 
 L -3.5 0 
@@ -122,37 +142,37 @@ L -3.5 0
        <use xlink:href="#m0c262c5b91" x="241.754687" y="37.975707" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
-     <g id="text_5">
+     <g id="text_7">
       <text style="font-size: 35px; font-family: 'Inter'; text-anchor: end" x="224.254687" y="54.928832" transform="rotate(-0 224.254687 54.928832)">Bereitschaft</text>
      </g>
     </g>
     <g id="ytick_2">
-     <g id="line2d_5">
+     <g id="line2d_7">
       <g>
        <use xlink:href="#m0c262c5b91" x="241.754687" y="102.091764" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
-     <g id="text_6">
+     <g id="text_8">
       <text style="font-size: 35px; font-family: 'Inter'; text-anchor: end" x="224.254687" y="119.044889" transform="rotate(-0 224.254687 119.044889)">Einsatz</text>
      </g>
     </g>
     <g id="ytick_3">
-     <g id="line2d_6">
+     <g id="line2d_8">
       <g>
        <use xlink:href="#m0c262c5b91" x="241.754687" y="166.207821" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
-     <g id="text_7">
+     <g id="text_9">
       <text style="font-size: 35px; font-family: 'Inter'; text-anchor: end" x="224.254687" y="183.160946" transform="rotate(-0 224.254687 183.160946)">Nur Relais*</text>
      </g>
     </g>
     <g id="ytick_4">
-     <g id="line2d_7">
+     <g id="line2d_9">
       <g>
        <use xlink:href="#m0c262c5b91" x="241.754687" y="230.323878" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
-     <g id="text_8">
+     <g id="text_10">
       <text style="font-size: 35px; font-family: 'Inter'; text-anchor: end" x="224.254687" y="247.277003" transform="rotate(-0 224.254687 247.277003)">Dauerbetrieb</text>
      </g>
     </g>
@@ -167,17 +187,17 @@ L 241.754687 7.2
 L 867.705258 261.099585 
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
-   <g id="text_9">
-    <text style="font-size: 35px; font-family: 'Inter'; text-anchor: start" x="792.059532" y="50.707641" transform="rotate(-0 792.059532 50.707641)">50</text>
-   </g>
-   <g id="text_10">
-    <text style="font-size: 35px; font-family: 'Inter'; text-anchor: start" x="686.493956" y="114.823698" transform="rotate(-0 686.493956 114.823698)">40</text>
-   </g>
    <g id="text_11">
-    <text style="font-size: 35px; font-family: 'Inter'; text-anchor: start" x="660.861198" y="178.939754" transform="rotate(-0 660.861198 178.939754)">38</text>
+    <text style="font-size: 35px; font-family: 'Inter'; text-anchor: start" x="792.059532" y="50.707641" transform="rotate(-0 792.059532 50.707641)">20</text>
    </g>
    <g id="text_12">
-    <text style="font-size: 35px; font-family: 'Inter'; text-anchor: start" x="337.925706" y="243.055811" transform="rotate(-0 337.925706 243.055811)">8</text>
+    <text style="font-size: 35px; font-family: 'Inter'; text-anchor: start" x="746.861971" y="114.823698" transform="rotate(-0 746.861971 114.823698)">18</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 35px; font-family: 'Inter'; text-anchor: start" x="740.792663" y="178.939754" transform="rotate(-0 740.792663 178.939754)">18</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 35px; font-family: 'Inter'; text-anchor: start" x="442.297471" y="243.055811" transform="rotate(-0 442.297471 243.055811)">7</text>
    </g>
   </g>
  </g>
