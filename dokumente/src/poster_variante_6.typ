@@ -163,8 +163,8 @@
 
     == Fazit
     #grid(
-      columns: (1fr, 8.8cm),
-      gutter: 1cm,
+      columns: (1fr, 10.5cm),
+      gutter: 0.5cm,
       align: horizon,
       [Ein Mesh aus mehreren CommsCubes eignet sich als redundantes Funksystem für Textnachrichten. Es kommt ohne Infrastruktur aus und der Akku reicht für mehrere Tage.],
       image("bilder/commscube_foto.png"),
