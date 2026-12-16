@@ -91,6 +91,21 @@
   line(length: 100%, stroke: 0.25cm + dunkel),
 )
 
+// Skizze: Funkgeräte an einem ausgefallenen Mast. Gezeichnet ist die linke Hälfte, die rechte ist gespiegelt.
+#let zug(stift, start, ..punkte) = place(curve(stroke: stift, curve.move(start), ..punkte.pos().map(p => curve.line(p))))
+#let haelfte = box(width: 9cm, height: 9.4cm, {
+  for y in (1.3cm, 5.9cm) {
+    place(dx: 0.6cm, dy: y - 1.2cm, rect(width: 0.3cm, height: 1.2cm, fill: dunkel)) // Antenne
+    place(dx: 0.3cm, dy: y, rect(width: 1.5cm, height: 2.6cm, inset: 0.35cm, stroke: 0.18cm + dunkel, rect(width: 100%, height: 0.6cm, fill: dunkel)))
+  }
+  let funk = (paint: luma(150), thickness: 0.14cm, dash: (0.4cm, 0.35cm))
+  zug(funk, (2cm, 2.6cm), (6.8cm, 4cm))
+  zug(funk, (2cm, 7.2cm), (6.8cm, 5.8cm))
+  zug(0.15cm + dunkel, (9cm, 0.3cm), (7.3cm, 9.2cm), (9cm, 7.9cm), (7.7cm, 6.9cm), (9cm, 5.7cm), (8.2cm, 4.7cm), (9cm, 3.5cm), (8.6cm, 2.5cm)) // Mast
+  zug(0.45cm + akzent, (7.5cm, 3.4cm), (9cm, 4.9cm), (7.5cm, 6.4cm)) // Kreuz
+})
+#let ausfall = stack(dir: ltr, haelfte, scale(x: -100%, haelfte))
+
 // Mesh-Skizze
 #let mesh = {
   let knoten = (
@@ -167,10 +182,15 @@
   = Motivation
   #kern[Helfer müssen sich auch dann verständigen, wenn Handynetz und Behördenfunk ausfallen.]
 
-  Wir haben deshalb ein robustes Gerät für kurze Textnachrichten gebaut. Es braucht weder Funkmasten noch Internet oder Steckdose.
+  Handynetz und Behördenfunk brauchen Funkmasten. Fallen diese aus, etwa bei Stromausfall, erreichen Helfer einander nicht mehr über größere Entfernungen.
+
+  #figure(
+    block(stroke: 0.05cm + linie, width: 100%, inset: 0.8cm, align(center, ausfall)),
+    caption: [Behördenfunk: Ohne Mast kein Netz],
+  ) <abb-ausfall>
 
   == Einsatzbeispiele
-  - Blackout: Strom und Handynetz sind weg. Hilfsstationen bleiben trotzdem in Kontakt.
+  - Blackout: Mit dem Strom fallen Handynetz und Behördenfunk aus. Hilfsstationen bleiben trotzdem in Kontakt.
   - Großeinsatz: Die Netze laufen, aber der Einsatzfunk ist überlastet. Material und Verpflegung werden über den CommsCube abgestimmt.
 
   == Anforderungen
