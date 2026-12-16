@@ -169,11 +169,6 @@
 
   Wir haben deshalb ein robustes Gerät für kurze Textnachrichten gebaut. Es braucht weder Funkmasten noch Internet oder Steckdose.
 
-  #figure(
-    image("bilder/commscube_foto.png", width: 14cm),
-    caption: [Foto des CommsCube],
-  ) <abb-geraet>
-
   == Einsatzbeispiele
   - Blackout: Strom und Handynetz sind weg. Hilfsstationen bleiben trotzdem in Kontakt.
   - Großeinsatz: Die Netze laufen, aber der Einsatzfunk ist überlastet. Material und Verpflegung werden über den CommsCube abgestimmt.
@@ -240,7 +235,13 @@
   Ein Handy hält etwa einen Tag. Der CommsCube hält im Dauerbetrieb rund siebenmal so lange, mit der Ladung von etwa zwei Handyakkus @handyakku.
 
   == Fazit
-  Ein Mesh aus mehreren #box[CommsCubes] eignet sich als redundantes Funksystem für Textnachrichten. Es kommt ohne Infrastruktur aus und der Akku reicht für mehrere Tage.
+  #grid(
+    columns: (1fr, 8.8cm),
+    column-gutter: 1cm,
+    align: horizon,
+    [Ein Mesh aus mehreren #box[CommsCubes] eignet sich als redundantes Funksystem für Textnachrichten. Es kommt ohne Infrastruktur aus und der Akku reicht für mehrere Tage.],
+    image("bilder/commscube_foto.png"),
+  )
 ]
 
 #let vertiefung-3 = vertiefung[Akkulaufzeit][
