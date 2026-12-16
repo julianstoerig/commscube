@@ -243,7 +243,7 @@
   == Energiebedarf
   #figure(
     image("bilder/energie_laufzeit_rot_breit.svg"),
-    caption: read("bilder/energie_laufzeit.txt"),
+    caption: [Geschätzte Laufzeit je Akkuladung \ \* Leitet nur Nachrichten anderer weiter, ohne Anzeige und Ortung.],
   ) <abb-energie>
 
   == Szenarien
