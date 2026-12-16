@@ -97,8 +97,8 @@
     }
     let (ax, ay) = knoten.first()
     let (bx, by) = knoten.last()
-    place(dx: ax * e - 2cm, dy: ay * e + 0.3cm, text(size: 26pt, weight: "bold")[A])
-    place(dx: bx * e + 1.1cm, dy: by * e - 0.2cm, text(size: 26pt, weight: "bold")[B])
+    place(dx: ax * e - 1.2cm, dy: ay * e + 1.2cm, text(size: 44pt, weight: "bold")[A])
+    place(dx: bx * e + 1.1cm, dy: by * e - 0.5cm, text(size: 44pt, weight: "bold")[B])
   })
 }
 
