@@ -1,6 +1,6 @@
-// Poster A0 hochkant, Variante 6: Aufbau wie Variante 3, Inhalt wie Variante 5
+// poster a0 hochkant
 #let dunkel = black
-// Rot aus dem Logo der Hochschule München
+// rot aus dem logo der hochschule
 #let akzent = rgb("#FC5555")
 #let grau = rgb("#5b6675")
 #let linie = luma(215)
@@ -9,13 +9,12 @@
 
 #set page(paper: "a0", margin: (x: 3.5cm, top: 3cm, bottom: 3.5cm), fill: white)
 
-// Deutsche Silbentrennung auch im Flattersatz, aber sparsam:
-// hohe Kosten je Trennung, kurze Wörter und Namen bleiben ganz
+// deutsche silbentrennung aber sparsam
 #set text(lang: "de", region: "DE", hyphenate: true, costs: (hyphenation: 300%), size: 38pt, font: "Libertinus Serif", fill: dunkel)
 #set par(leading: 0.55em, spacing: 0.9em, linebreaks: "optimized")
 #show regex("\b(\p{L}{1,10}|CommsCubes?|Meshtastic)\b"): set text(hyphenate: false)
 
-// Überschriften: Nummer in Akzentfarbe, feine Linie darunter
+// überschrift mit nummer und linie
 #set heading(numbering: "1")
 #show heading.where(level: 1): set text(size: 60pt, hyphenate: false)
 #show heading.where(level: 1): it => block(
@@ -27,28 +26,27 @@
   [#text(fill: akzent, counter(heading).display(it.numbering)) #h(0.4em) #it.body],
 )
 
-// Aufzählungszeichen: rotes Dreieck
+// rotes dreieck als aufzählungszeichen
 #let dreieck = box(baseline: -0.12em, polygon(fill: akzent, (0em, 0em), (0.55em, 0.3em), (0em, 0.6em)))
 #show title: set text(size: 120pt, weight: "bold")
 
-// Zwischentitel innerhalb eines Teils, ohne Nummer
+// zwischentitel ohne nummer
 #show heading.where(level: 2): set text(size: 38pt, hyphenate: false)
 #show heading.where(level: 2): it => block(above: 1.4cm, below: 0.6cm, it.body)
 
 #set list(marker: dreieck, body-indent: 0.6em, spacing: 0.7em)
 
-// Bildunterschrift mit fetter Kennung, z. B. „Abbildung 1:“
+// bildunterschrift mit fetter nummer
 #set figure(gap: 0.8cm)
 #show figure.caption: it => {
   set text(size: 32pt)
   show regex("10\s000-mAh-Akku"): box
   let inhalt = [#strong[#it.supplement #context it.counter.display(it.numbering):] #it.body]
-  // Kurze Unterschriften mittig, mehrzeilige linksbündig
+  // kurze unterschriften mittig und lange linksbündig
   layout(platz => block(width: platz.width, align(if measure(inhalt).width > platz.width { left } else { center }, inhalt)))
 }
 
-// Kernaussage eines Teils, steht direkt unter der Überschrift.
-// Die drei Kernaussagen ergeben zusammen die Kurzfassung des Posters.
+// kernaussage unter der überschrift
 #let kern(inhalt) = block(
   width: 100%,
   below: 1.4cm,
@@ -61,15 +59,14 @@
   },
 )
 
-// Vertiefung am Fuß eines Teils, grau hinterlegt und kleiner gesetzt.
-// Der Rest des Posters ist ohne sie verständlich.
+// grauer kasten für interessierte
 #let vertiefung(titel, inhalt) = {
   set text(size: 32pt)
   heading(level: 2)[#text(fill: grau, weight: "regular")[Für Interessierte:] #titel]
   inhalt
 }
 
-// Kopf
+// kopf mit titel und logos
 #let kopf = stack(
   spacing: 1.5cm,
   grid(
@@ -91,22 +88,22 @@
   line(length: 100%, stroke: 0.25cm + dunkel),
 )
 
-// Skizze: Funkgeräte an einem ausgefallenen Mast. Gezeichnet ist die linke Hälfte, die rechte ist gespiegelt.
+// linke hälfte der skizze wird nach rechts gespiegelt
 #let zug(stift, start, ..punkte) = place(curve(stroke: stift, curve.move(start), ..punkte.pos().map(p => curve.line(p))))
 #let haelfte = box(width: 9cm, height: 9.4cm, {
   for y in (1.3cm, 5.9cm) {
-    place(dx: 0.6cm, dy: y - 1.2cm, rect(width: 0.3cm, height: 1.2cm, fill: dunkel)) // Antenne
+    place(dx: 0.6cm, dy: y - 1.2cm, rect(width: 0.3cm, height: 1.2cm, fill: dunkel)) // antenne
     place(dx: 0.3cm, dy: y, rect(width: 1.5cm, height: 2.6cm, inset: 0.35cm, stroke: 0.18cm + dunkel, rect(width: 100%, height: 0.6cm, fill: dunkel)))
   }
   let funk = (paint: luma(150), thickness: 0.14cm, dash: (0.4cm, 0.35cm))
   zug(funk, (2cm, 2.6cm), (6.8cm, 4cm))
   zug(funk, (2cm, 7.2cm), (6.8cm, 5.8cm))
-  zug(0.15cm + dunkel, (9cm, 0.3cm), (7.3cm, 9.2cm), (9cm, 7.9cm), (7.7cm, 6.9cm), (9cm, 5.7cm), (8.2cm, 4.7cm), (9cm, 3.5cm), (8.6cm, 2.5cm)) // Mast
-  zug(0.45cm + akzent, (7.5cm, 3.4cm), (9cm, 4.9cm), (7.5cm, 6.4cm)) // Kreuz
+  zug(0.15cm + dunkel, (9cm, 0.3cm), (7.3cm, 9.2cm), (9cm, 7.9cm), (7.7cm, 6.9cm), (9cm, 5.7cm), (8.2cm, 4.7cm), (9cm, 3.5cm), (8.6cm, 2.5cm)) // mast
+  zug(0.45cm + akzent, (7.5cm, 3.4cm), (9cm, 4.9cm), (7.5cm, 6.4cm)) // kreuz
 })
 #let ausfall = stack(dir: ltr, haelfte, scale(x: -100%, haelfte))
 
-// Mesh-Skizze
+// skizze vom mesh
 #let mesh = {
   let knoten = (
     (2, 14), (8, 4), (10, 17), (16, 9), (21, 19), (24, 3), (28, 12), (34, 6), (33, 18),
@@ -134,8 +131,8 @@
   })
 }
 
-// Explosionszeichnung mit nummerierten Teilen, Beschriftung in gleichen Abständen.
-// Je Teil: Punkt in der Zeichnung in Pixeln der Vorlage (596 × 1088) und Name
+// explosionszeichnung mit nummerierten teilen
+// position in pixeln der vorlage und name
 #let explosion(breite: 10cm) = {
   let teile = (
     (547, 199, [Gehäuse vorn]),
@@ -169,14 +166,14 @@
   })
 }
 
-// Literatur, Einträge auf drei Spalten verteilt (dafür feste Höhe)
+// literatur in drei spalten
 #let literatur = block(width: 100%, stroke: (top: 0.08cm + linie), inset: (top: 1cm))[
   #set text(size: 21pt, fill: grau)
   #block(height: 10.2cm, columns(3, gutter: 3cm, bibliography("refs.bib", title: none, style: "ieee")))
 ]
 
 
-// Aufbau jedes Teils: Kernaussage, Einzelheiten unter Zwischentiteln, Vertiefung.
+// texte der drei teile
 
 #let teil-1 = [
   = Motivation
@@ -273,8 +270,7 @@
   Von den 49~mA braucht die Ortung 27~mA und der Funk 19~mA, berechnet aus Datenblättern @l76k @rak4631. Die 85~% sind eine Annahme für Kälte und Alterung.
 ]
 
-// Drei Teile von links nach rechts, getrennt durch senkrechte Linien.
-// Darunter je eine Vertiefung, alle drei gleich hoch.
+// drei spalten mit je einer vertiefung darunter
 #let trennlinie = align(center, line(angle: 90deg, length: 100%, stroke: 0.06cm + linie))
 #let teile = grid(
   columns: (1fr, 3cm, 1fr, 3cm, 1fr),
@@ -286,7 +282,7 @@
   vertiefung-1, [], vertiefung-2, [], vertiefung-3,
 )
 
-// Ganze Seite als Raster mit fester Höhe
+// ganze seite als raster
 #block(height: 100%, grid(
   rows: (auto, 1fr, auto),
   row-gutter: 1.5cm,
