@@ -240,7 +240,7 @@
   Ein Handy hält etwa einen Tag. Der CommsCube hält im Dauerbetrieb rund siebenmal so lange, mit der Ladung von etwa zwei Handyakkus @handyakku.
 
   == Fazit
-  Nach Aufbau und Rechnung eignet sich ein Mesh aus #box[CommsCubes] als einfaches Ersatzsystem für Textnachrichten. Es kommt ohne Infrastruktur aus und der Akku reicht für mehrere Tage.
+  Ein Mesh aus mehreren #box[CommsCubes] eignet sich als redundantes Funksystem für Textnachrichten. Es kommt ohne Infrastruktur aus und der Akku reicht für mehrere Tage.
 ]
 
 #let vertiefung-3 = vertiefung[Akkulaufzeit][
