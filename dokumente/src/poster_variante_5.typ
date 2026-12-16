@@ -102,10 +102,11 @@
   })
 }
 
-// Literatur, Einträge auf vier Spalten verteilt (dafür feste Höhe)
+// Literatur, Einträge auf drei Spalten verteilt (dafür feste Höhe)
 #let literatur = block(width: 100%, stroke: (top: 0.08cm + linie), inset: (top: 1cm))[
   #set text(size: 26pt, fill: grau)
-  #block(height: 6cm, columns(4, gutter: 2.5cm, bibliography("refs.bib", title: none, style: "ieee")))
+  #set par(justify: false)
+  #block(height: 6.6cm, columns(3, gutter: 2.5cm, bibliography("refs.bib", title: none, style: "ieee")))
 ]
 
 
