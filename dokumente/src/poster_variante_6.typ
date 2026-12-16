@@ -173,17 +173,16 @@
 
   == Aufbau des Geräts
   - Funk: LoRa bei 868~MHz, lizenzfrei. Überträgt wenig Daten, dafür weit und energiesparend @lora-wiki.
-  - Software: angepasste Version des quelloffenen Meshtastic mit eigener Anzeige und Standardnachrichten @meshtastic-intro.
   - Anzeige: E-Paper mit 4,2 Zoll, braucht fast nur beim Umschalten Strom.
   - Bedienung: große Tasten, Drehrad, versenkter Notfall-Taster.
   - Ortung: über die Satelliten von GPS (USA), GLONASS (Russland) und BeiDou (China) @l76k.
   - Akku: Li-Ionen mit 10~000~mAh.
 ]
 
-#let vertiefung-2 = vertiefung[Weiterleiten][
+#let vertiefung-2 = vertiefung[Software][
+  - Meshtastic: quelloffene Software, von uns um eine eigene Anzeige und Standardnachrichten erweitert @meshtastic-intro.
   - Managed Flooding: Geräte mit schwachem Empfang senden zuerst, denn sie liegen meist am Rand der Reichweite. Wer eine Nachricht schon von anderen weitergeleitet hört, sendet sie nicht noch einmal @meshtastic-algo.
   - Hop-Limit: Eine Nachricht wird bis zu dreimal weitergeleitet @meshtastic-lora.
-  - Kernmodul: RAK4631 mit Controller nRF52840 und Funkchip SX1262 @rak4631.
 ]
 
 #let teil-3 = [
